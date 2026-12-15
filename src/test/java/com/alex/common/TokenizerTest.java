@@ -1,4 +1,4 @@
-package com.alex.batch;
+package com.alex.common;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -10,8 +10,8 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-@DisplayName("WordCount Tokenizer Tests")
-public class WordCountTokenizerTest {
+@DisplayName("Tokenizer Tests")
+public class TokenizerTest {
 
     @Test
     @DisplayName("Should lower-case words and split on punctuation")
@@ -54,7 +54,7 @@ public class WordCountTokenizerTest {
 
     private static List<Tuple2<String, Integer>> flatMap(String line) {
         List<Tuple2<String, Integer>> out = new ArrayList<>();
-        new WordCount.Tokenizer().flatMap(line, new ListCollector<>(out));
+        new Tokenizer().flatMap(line, new ListCollector<>(out));
         return out;
     }
 }
