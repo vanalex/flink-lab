@@ -1,115 +1,114 @@
-# Bank Fraud Detection with Apache Flink
+# flink-lab
 
-A real-time fraud detection system for banking transactions using Apache Flink 1.13.
+A playground for learning Apache Flink 1.13 with small, self-contained Java examples:
 
-## Overview
-
-This application monitors bank transaction streams and flags suspicious activities based on four detection rules:
-
-1. **Alarmed Customers** - Transactions from customers on the alarmed list
-2. **Lost Cards** - Transactions using reported lost/stolen cards
-3. **Excessive Transactions** - More than 10 transactions within a 10-second window
-4. **Frequent City Changes** - 2+ city changes within a 10-second window
-
-## Architecture
-
-### Components
-
-- **BankDataServer.java** - Socket server that streams transaction data from `bank_data.txt` to port 9090
-- **Bank.java** - Flink streaming job that processes transactions and detects fraud
-- **AlarmedCustomer.java** - POJO for alarmed customer data
-- **LostCard.java** - POJO for lost card data
-
-### Data Files
-
-- `bank_data.txt` - Transaction data (53 transactions)
-  - Format: `txn_id,timestamp,city,customer_id,card_id,account_number,amount`
-  - Example: `HFXR347924,2018-06-14 23:32:23,Chandigarh,id_347hfx,hf98678167,123302773033,774`
-
-- `alarmed_cust.txt` - List of customers under investigation (17 customers)
-  - Format: `customer_id,card_id`
-  - Example: `id_576tck,tc62668365`
-
-- `lost_cards.txt` - Reported lost/stolen cards (35 cards)
-  - Format: `account_number,timestamp,name,status`
-  - Example: `130288773617,2018-01-10 23:41:27,John,Under Process`
-
-## Expected Fraud Detection Results
-
-Based on the sample data, the following transactions should be flagged:
-
-### 1. Alarmed Customers
-- **id_576tck** (line 4 in bank_data.txt) - Customer on alarmed list
-- **id_158gsb** (lines 5, 10, 14) - Customer on alarmed list
-- **id_909ktr** (line 19) - Customer on alarmed list
-
-### 2. Lost Cards
-- **Card 130288773617** (lines 6, 11 in bank_data.txt) - Card reported lost by John
-
-### 3. Excessive Transactions (>10 in 10 seconds)
-- **id_741yce** - Has 11+ transactions in rapid succession
-- **id_135pfx** - Has 10+ transactions
-
-### 4. Frequent City Changes (2+ changes in 10 seconds)
-- **id_741yce** - Changes: Amsterdam → Paris → Amsterdam
-
-## How to Run
-
-### Step 1: Start the Data Server
-```bash
-java BankDataServer
-```
-Output: `Bank Data Server started on port 9090`
-
-### Step 2: Run the Flink Job
-```bash
-java Bank
-```
-
-### Step 3: View Results
-
-**Console Output:**
-- Real-time logging of all fraud detection events
-- Flagged transactions printed with `__ALARM__` prefix
-
-**File Output:**
-- Flagged transactions saved to: `/Users/alex/javaws/bank_flink_V_1.13/flagged_transaction/`
-- Files are created with rolling policy (new files created periodically)
-
-## Flink Processing Details
-
-### Broadcast State Pattern
-- `alarmed_cust.txt` and `lost_cards.txt` are broadcast to all parallel operators
-- Allows efficient checking of incoming transactions against reference data
-
-### Windowing
-- **Tumbling Windows**: 10-second non-overlapping windows
-- Used for excessive transaction counting and city change detection
-
-### Stream Union
-All four fraud detection streams are merged into a single output stream for unified processing.
-
-## Configuration
-
-- **Port**: 9090 (configurable in both BankDataServer and Bank)
-- **Window Size**: 10 seconds (configurable in Bank.java)
-- **Excessive Transaction Threshold**: 10 transactions (configurable in FilterAndMapMoreThan10)
-- **City Change Threshold**: 2 changes (configurable in Citychange)
+| Example | Package | API | What it shows |
+|---|---|---|---|
+| Bank fraud detection | `com.alex.fraud` | DataStream | Socket source, broadcast state, keyed tumbling windows, stream union, file sink |
+| Stock analysis | `com.alex.stock` | DataStream | File source, event time and watermarks, windowed stats with keyed state, threshold alerts |
+| Joins | `com.alex.joins` | DataSet (batch) | Inner, left outer, right outer and full outer joins |
 
 ## Requirements
 
-- Java 8 or higher
-- Apache Flink 1.13
-- SLF4J for logging
+- JDK 17 or 21. The code compiles for Java 17. Flink 1.13 is old, so newer JDKs such as 27 aren't supported.
+- Maven 3, or IntelliJ with the Maven project imported.
+- Flink 1.13.1. Its dependencies come from `pom.xml`, so you don't need a separate Flink installation to run locally.
 
-## Output Format
+Every example runs in an embedded local Flink cluster from its `main` method. Run each one from the **project root**, because the input paths are relative to it.
 
-Flagged transactions are output as `Tuple2<String, String>`:
-- `f0`: `"__ALARM__"`
-- `f1`: Description of the fraud type and transaction details
+## Project layout
 
-Example:
 ```
-(__ALARM__, Transaction: (id_576tck,TCKV576600,2018-06-14...) is by an ALARMED customer)
-(__ALARM__, Transaction: (id_741yce,UXJT427774,2018-06-14...) marked for FREQUENT city changes)
+src/main/java/com/alex/
+├── fraud/                  # bank fraud detection
+│   ├── Bank.java                 # original single-file version
+│   ├── BankFraudDetection.java   # refactored version (uses config/, functions/, model/)
+│   ├── BankDataServer.java       # socket server that replays bank_data.txt
+│   ├── config/  functions/  model/
+├── stock/Stock.java        # stock price/volume analysis
+└── joins/                  # batch join examples
+src/main/resources/
+├── bank_data.txt  alarmed_cust.txt  lost_cards.txt   # fraud data
+├── FUTURES_TRADES.txt                                # stock data
+└── joins/person.txt  joins/location.txt              # join data
+```
+
+---
+
+## 1. Bank fraud detection
+
+Watches a stream of bank transactions and flags suspicious ones using four rules:
+
+1. **Alarmed customers**: the transaction belongs to a customer on the alarmed list.
+2. **Lost cards**: the transaction uses a card reported lost or stolen.
+3. **Excessive transactions**: more than 10 transactions from one customer in a 10-second window.
+4. **Frequent city changes**: 2 or more city changes for one customer in a 10-second window.
+
+There are two versions of the job:
+- **`Bank`** is the original version, with everything in one file.
+- **`BankFraudDetection`** is the refactored version. Settings are in `config/FraudDetectionConfig`, each rule has its own class in `functions/` (`AlarmedCustomerCheckFunction`, `LostCardCheckFunction`, `ExcessiveTransactionsFilter`, `CityChangeProcessFunction`), and the POJOs are in `model/`. Unit tests are in `src/test`.
+
+**How it works**
+- `alarmed_cust.txt` and `lost_cards.txt` are sent to every parallel task as **broadcast state**, so each transaction is checked against local copies.
+- The excessive-transaction and city-change rules use **10-second tumbling windows** keyed by customer.
+- The four alert streams are **unioned** into one stream, which is printed and written with a `StreamingFileSink`.
+
+**Data**
+- `bank_data.txt` has 53 transactions in the format `txn_id,timestamp,city,customer_id,card_id,account_number,amount`.
+- `alarmed_cust.txt` has 17 entries in the format `customer_id,card_id`.
+- `lost_cards.txt` has 35 entries in the format `account_number,timestamp,name,status`.
+
+**Run**
+1. Start `com.alex.fraud.BankDataServer`. It listens on `localhost:9090` and prints `Bank Data Server started on port 9090`.
+2. Start `com.alex.fraud.BankFraudDetection` (or `com.alex.fraud.Bank`).
+
+Alerts are printed to the console with the prefix `__ALARM__`. They are also written to the folder set by `FraudDetectionConfig.OUTPUT_PATH`, and `Bank.java` has its own path in the code. That path is absolute, so change it for your machine.
+
+**Expected alerts with the sample data**
+- Alarmed customers: `id_576tck`, `id_158gsb`, `id_909ktr`
+- Lost card: `130288773617`
+- Excessive transactions: `id_741yce`, `id_135pfx`
+- Frequent city changes: `id_741yce` (Amsterdam → Paris → Amsterdam)
+
+Settings such as the port, window sizes and thresholds are in `FraudDetectionConfig`.
+
+---
+
+## 2. Stock analysis
+
+`com.alex.stock.Stock` reads `FUTURES_TRADES.txt` (`date,time,price,volume`) with a `FileSource`. It assigns event-time timestamps and computes two outputs:
+
+- **Per-minute report**: max and min price and volume in each 1-minute tumbling window, compared with the previous window using keyed `ValueState`. Written to `./report.txt/`.
+- **Large-delta alert**: an alert when the price moves more than 5% across 5-minute windows. Written to `./Alert.txt/`.
+
+Checkpointing is on (every 5 seconds). Run the `main` method from the project root.
+
+---
+
+## 3. Joins (batch)
+
+These jobs join `joins/person.txt` (`id,name`) with `joins/location.txt` (`id,city`) on `id`:
+
+| Class | Result |
+|---|---|
+| `InnerJoin` | Only ids present in both files |
+| `LeftOuterJoin` | Every person, with `NULL` when there is no location |
+| `RightOuterJoin` | Every location, with `NULL` when there is no person |
+| `FullOuterJoin` | Every id from both files |
+
+By default the result is printed to stdout, sorted by id. The optional arguments are:
+
+```
+--input1 <persons file>  --input2 <locations file>  --output <csv path>
+```
+
+`--output` writes a single space-separated file and overwrites it if it exists.
+
+---
+
+## Building
+
+```bash
+mvn package      # builds target/flink-lab-1.0-SNAPSHOT-jar-with-dependencies.jar
+mvn test         # runs the fraud detection unit tests
 ```
