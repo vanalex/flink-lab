@@ -7,6 +7,7 @@ A playground for learning Apache Flink 1.13 with small, self-contained Java exam
 | Bank fraud detection | `com.alex.fraud` | DataStream | Socket source, broadcast state, keyed tumbling windows, stream union, file sink |
 | Stock analysis | `com.alex.stock` | DataStream | File source, event time and watermarks, windowed stats with keyed state, threshold alerts |
 | Joins | `com.alex.joins` | DataSet (batch) | Inner, left outer, right outer and full outer joins |
+| Side outputs | `com.alex.streaming.SideOutput` | DataStream | `ProcessFunction` with `OutputTag`s splitting one stream into three |
 
 ## Requirements
 
@@ -103,6 +104,22 @@ By default the result is printed to stdout, sorted by id. The optional arguments
 ```
 
 `--output` writes a single space-separated file and overwrites it if it exists.
+
+---
+
+## 4. Side outputs
+
+`com.alex.streaming.SideOutput` tokenizes the built-in Hamlet excerpt (`common/Hamlet`) with the shared `Tokenizer`, then `WordLengthSplitter` routes each word by length in a single operator:
+
+| Stream | Words | Output |
+|---|---|---|
+| main | shorter than the limit | running count per word, e.g. `short:8> (to,15)` |
+| `EXACT` side output | exactly the limit | the word, e.g. `exact:2> sleep` |
+| `LONGER` side output | longer than the limit | the word, e.g. `long:4> whether` |
+
+The side outputs carry `String` while the main output carries `(word, count)` tuples: a side output can have its own type. Read them with `getSideOutput(tag)` on the `SingleOutputStreamOperator` that `process()` returns.
+
+Optional arguments: `--length <n>` (default 5), and `--port <port>` / `--host <host>` to read lines from a socket (`nc -lk 9999`) instead of the built-in text.
 
 ---
 
