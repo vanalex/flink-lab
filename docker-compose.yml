@@ -1,0 +1,85 @@
+# Local infra for flink-lab connector integrations.
+#
+#   docker compose up -d
+#   docker compose down -v      # stop and wipe data
+#
+# Kafka API (Redpanda):
+#   - from the host / IDE jobs:     localhost:9092
+#   - from other containers:        redpanda:29092
+# Redpanda Console:                 http://localhost:8080
+# Schema Registry:                  http://localhost:8081
+# Admin API:                        http://localhost:9644
+
+name: flink-connectors
+
+services:
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.3.6
+    container_name: redpanda
+    command:
+      - redpanda
+      - start
+      - --mode=dev-container
+      - --smp=1
+      - --memory=1G
+      - --kafka-addr=internal://0.0.0.0:29092,external://0.0.0.0:9092
+      - --advertise-kafka-addr=internal://redpanda:29092,external://localhost:9092
+      - --schema-registry-addr=internal://0.0.0.0:28081,external://0.0.0.0:8081
+      - --pandaproxy-addr=internal://0.0.0.0:28082,external://0.0.0.0:8082
+      - --advertise-pandaproxy-addr=internal://redpanda:28082,external://localhost:8082
+      - --rpc-addr=redpanda:33145
+      - --advertise-rpc-addr=redpanda:33145
+    ports:
+      - "9092:9092"   # Kafka API
+      - "8081:8081"   # Schema Registry
+      - "8082:8082"   # HTTP Proxy
+      - "9644:9644"   # Admin API
+    volumes:
+      - redpanda-data:/var/lib/redpanda/data
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -E 'Healthy:.+true' || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # One-shot job: creates the topics, then exits.
+  # NOTE: these names come from flink-learning's configs; rename for flink-lab jobs.
+  redpanda-init:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.3.6
+    container_name: redpanda-init
+    depends_on:
+      redpanda:
+        condition: service_healthy
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        for t in zhisheng metric-test student alert-metrics; do
+          rpk topic create "$$t" -p 3 -r 1 -X brokers=redpanda:29092 || true
+        done
+        rpk topic list -X brokers=redpanda:29092
+    restart: "no"
+
+  redpanda-console:
+    image: docker.redpanda.com/redpandadata/console:v2.8.2
+    container_name: redpanda-console
+    depends_on:
+      redpanda:
+        condition: service_healthy
+    entrypoint: ["/bin/sh", "-c", "echo \"$$CONSOLE_CONFIG_FILE\" > /tmp/config.yml && /app/console"]
+    environment:
+      CONFIG_FILEPATH: /tmp/config.yml
+      CONSOLE_CONFIG_FILE: |
+        kafka:
+          brokers: ["redpanda:29092"]
+          schemaRegistry:
+            enabled: true
+            urls: ["http://redpanda:28081"]
+        redpanda:
+          adminApi:
+            enabled: true
+            urls: ["http://redpanda:9644"]
+    ports:
+      - "8080:8080"
+
+volumes:
+  redpanda-data:

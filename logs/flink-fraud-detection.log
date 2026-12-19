@@ -1224,3 +1224,105 @@
 2025-12-10 12:32:45.592 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
 2025-12-10 12:32:45.593 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_3, Transaction count: 5
 2025-12-10 12:32:45.593 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_3 has 5 transactions - OK
+2026-12-19 14:51:36.067 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.426 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_6, Transaction count: 1000
+2026-12-19 14:51:36.426 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_6 has 1000 transactions (>10)
+2026-12-19 14:51:36.438 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.439 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer-123_ABC, Transaction count: 15
+2026-12-19 14:51:36.439 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer-123_ABC has 15 transactions (>10)
+2026-12-19 14:51:36.440 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.441 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_10, Transaction count: 25
+2026-12-19 14:51:36.441 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_10 has 25 transactions (>10)
+2026-12-19 14:51:36.441 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.441 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, Transaction count: 15
+2026-12-19 14:51:36.441 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX has 15 transactions (>10)
+2026-12-19 14:51:36.443 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.443 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: , Transaction count: 15
+2026-12-19 14:51:36.443 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer  has 15 transactions (>10)
+2026-12-19 14:51:36.444 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.444 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_5, Transaction count: 1
+2026-12-19 14:51:36.444 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_5 has 1 transactions - OK
+2026-12-19 14:51:36.444 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.444 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_11, Transaction count: -5
+2026-12-19 14:51:36.445 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_11 has -5 transactions - OK
+2026-12-19 14:51:36.445 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.445 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_4, Transaction count: 0
+2026-12-19 14:51:36.445 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_4 has 0 transactions - OK
+2026-12-19 14:51:36.446 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.446 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_9, Transaction count: 9
+2026-12-19 14:51:36.446 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_9 has 9 transactions - OK
+2026-12-19 14:51:36.447 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.447 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_a, Transaction count: 5
+2026-12-19 14:51:36.447 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_a has 5 transactions - OK
+2026-12-19 14:51:36.447 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_b, Transaction count: 15
+2026-12-19 14:51:36.447 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_b has 15 transactions (>10)
+2026-12-19 14:51:36.447 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_c, Transaction count: 10
+2026-12-19 14:51:36.447 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_c has 10 transactions - OK
+2026-12-19 14:51:36.448 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_d, Transaction count: 12
+2026-12-19 14:51:36.448 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_d has 12 transactions (>10)
+2026-12-19 14:51:36.448 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.448 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_2, Transaction count: 10
+2026-12-19 14:51:36.448 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_2 has 10 transactions - OK
+2026-12-19 14:51:36.449 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.449 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_8, Transaction count: 20
+2026-12-19 14:51:36.449 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_8 has 20 transactions (>10)
+2026-12-19 14:51:36.450 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.450 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_7, Transaction count: 11
+2026-12-19 14:51:36.450 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_7 has 11 transactions (>10)
+2026-12-19 14:51:36.450 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.450 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_1, Transaction count: 11
+2026-12-19 14:51:36.450 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_1 has 11 transactions (>10)
+2026-12-19 14:51:36.451 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:36.452 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_3, Transaction count: 5
+2026-12-19 14:51:36.452 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_3 has 5 transactions - OK
+2026-12-19 14:51:41.856 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.143 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_6, Transaction count: 1000
+2026-12-19 14:51:42.143 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_6 has 1000 transactions (>10)
+2026-12-19 14:51:42.151 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.151 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer-123_ABC, Transaction count: 15
+2026-12-19 14:51:42.152 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer-123_ABC has 15 transactions (>10)
+2026-12-19 14:51:42.152 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.152 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_10, Transaction count: 25
+2026-12-19 14:51:42.152 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_10 has 25 transactions (>10)
+2026-12-19 14:51:42.153 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.153 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, Transaction count: 15
+2026-12-19 14:51:42.153 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX has 15 transactions (>10)
+2026-12-19 14:51:42.153 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.154 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: , Transaction count: 15
+2026-12-19 14:51:42.154 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer  has 15 transactions (>10)
+2026-12-19 14:51:42.154 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.154 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_5, Transaction count: 1
+2026-12-19 14:51:42.154 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_5 has 1 transactions - OK
+2026-12-19 14:51:42.155 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.155 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_11, Transaction count: -5
+2026-12-19 14:51:42.155 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_11 has -5 transactions - OK
+2026-12-19 14:51:42.155 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.155 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_4, Transaction count: 0
+2026-12-19 14:51:42.155 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_4 has 0 transactions - OK
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_9, Transaction count: 9
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_9 has 9 transactions - OK
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_a, Transaction count: 5
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_a has 5 transactions - OK
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_b, Transaction count: 15
+2026-12-19 14:51:42.156 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_b has 15 transactions (>10)
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_c, Transaction count: 10
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_c has 10 transactions - OK
+2026-12-19 14:51:42.156 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_d, Transaction count: 12
+2026-12-19 14:51:42.157 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_d has 12 transactions (>10)
+2026-12-19 14:51:42.157 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.157 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_2, Transaction count: 10
+2026-12-19 14:51:42.157 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_2 has 10 transactions - OK
+2026-12-19 14:51:42.158 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.158 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_8, Transaction count: 20
+2026-12-19 14:51:42.158 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_8 has 20 transactions (>10)
+2026-12-19 14:51:42.158 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.158 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_7, Transaction count: 11
+2026-12-19 14:51:42.158 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_7 has 11 transactions (>10)
+2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_1, Transaction count: 11
+2026-12-19 14:51:42.159 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_1 has 11 transactions (>10)
+2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_3, Transaction count: 5
+2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_3 has 5 transactions - OK

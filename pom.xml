@@ -50,6 +50,13 @@
             <artifactId>flink-connector-twitter_2.11</artifactId>
             <version>${flink.version}</version>
         </dependency>
+        <!-- Kafka connector (KafkaSource / FlinkKafkaProducer); works against Redpanda in docker-compose.yml -->
+        <dependency>
+            <groupId>org.apache.flink</groupId>
+            <artifactId>flink-connector-kafka_2.11</artifactId>
+            <version>${flink.version}</version>
+        </dependency>
+
         <!-- https://mvnrepository.com/artifact/org.apache.flink/flink-connector-files -->
         <dependency>
             <groupId>org.apache.flink</groupId>
