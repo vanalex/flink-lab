@@ -9,6 +9,10 @@
 # Redpanda Console:                 http://localhost:8080
 # Schema Registry:                  http://localhost:8081
 # Admin API:                        http://localhost:9644
+#
+# MySQL:                            localhost:3306 (root / root123456, db: test)
+#   - from other containers:        mysql:3306
+#   - CDC user:                     flink_cdc / flink_cdc
 
 name: flink-connectors
 
@@ -81,5 +85,36 @@ services:
     ports:
       - "8080:8080"
 
+  # MySQL sink for the mysql / jdbc connector examples.
+  # Credentials match flink-learning's SinkToMySQL (root / root123456, db "test").
+  # Binlog is ROW + full row image + GTID, so Flink CDC can read it later.
+  # Scripts in ./infra/mysql/init run only on first start (empty volume).
+  mysql:
+    image: mysql:8.4
+    container_name: mysql
+    command:
+      - --server-id=1
+      - --log-bin=mysql-bin
+      - --binlog-format=ROW
+      - --binlog-row-image=FULL
+      - --gtid-mode=ON
+      - --enforce-gtid-consistency=ON
+    environment:
+      MYSQL_ROOT_PASSWORD: root123456
+      MYSQL_DATABASE: test
+      TZ: UTC
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./infra/mysql/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
 volumes:
   redpanda-data:
+  mysql-data:
