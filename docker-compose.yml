@@ -10,7 +10,7 @@
 # Schema Registry:                  http://localhost:8081
 # Admin API:                        http://localhost:9644
 #
-# MySQL:                            localhost:3306 (root / root123456, db: test)
+# MySQL:                            localhost:3307 (root / root123456, db: test)
 #   - from other containers:        mysql:3306
 #   - CDC user:                     flink_cdc / flink_cdc
 
@@ -104,7 +104,7 @@ services:
       MYSQL_DATABASE: test
       TZ: UTC
     ports:
-      - "3306:3306"
+      - "3307:3306"   # 3307 on the host: a native MySQL already uses 3306
     volumes:
       - mysql-data:/var/lib/mysql
       - ./infra/mysql/init:/docker-entrypoint-initdb.d:ro

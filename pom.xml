@@ -57,6 +57,18 @@
             <version>${flink.version}</version>
         </dependency>
 
+        <!-- MySQL sink (com.alex.connectors.mysql): JDBC driver + JSON parsing of Kafka records -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <version>8.4.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>2.17.2</version>
+        </dependency>
+
         <!-- https://mvnrepository.com/artifact/org.apache.flink/flink-connector-files -->
         <dependency>
             <groupId>org.apache.flink</groupId>

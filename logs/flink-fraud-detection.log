@@ -1326,3 +1326,1017 @@
 2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
 2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_3, Transaction count: 5
 2026-12-19 14:51:42.159 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_3 has 5 transactions - OK
+2026-12-20 01:02:10.622 [main] WARN  com.alex.connectors.mysql.StudentJson$Parser - Dropping malformed record: not json
+2026-12-20 01:02:10.625 [main] WARN  com.alex.connectors.mysql.StudentJson$Parser - Dropping student with missing fields: {"id":1,"age":20}
+2026-12-20 01:02:10.655 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.033 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_6, Transaction count: 1000
+2026-12-20 01:02:11.033 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_6 has 1000 transactions (>10)
+2026-12-20 01:02:11.041 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.041 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer-123_ABC, Transaction count: 15
+2026-12-20 01:02:11.041 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer-123_ABC has 15 transactions (>10)
+2026-12-20 01:02:11.042 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.043 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_10, Transaction count: 25
+2026-12-20 01:02:11.043 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_10 has 25 transactions (>10)
+2026-12-20 01:02:11.044 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.044 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, Transaction count: 15
+2026-12-20 01:02:11.044 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX has 15 transactions (>10)
+2026-12-20 01:02:11.046 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.046 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: , Transaction count: 15
+2026-12-20 01:02:11.046 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer  has 15 transactions (>10)
+2026-12-20 01:02:11.047 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.047 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_5, Transaction count: 1
+2026-12-20 01:02:11.047 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_5 has 1 transactions - OK
+2026-12-20 01:02:11.048 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.048 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_11, Transaction count: -5
+2026-12-20 01:02:11.048 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_11 has -5 transactions - OK
+2026-12-20 01:02:11.049 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.049 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_4, Transaction count: 0
+2026-12-20 01:02:11.049 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_4 has 0 transactions - OK
+2026-12-20 01:02:11.050 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.051 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_9, Transaction count: 9
+2026-12-20 01:02:11.051 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_9 has 9 transactions - OK
+2026-12-20 01:02:11.051 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.052 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_a, Transaction count: 5
+2026-12-20 01:02:11.052 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_a has 5 transactions - OK
+2026-12-20 01:02:11.052 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_b, Transaction count: 15
+2026-12-20 01:02:11.052 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_b has 15 transactions (>10)
+2026-12-20 01:02:11.052 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_c, Transaction count: 10
+2026-12-20 01:02:11.052 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_c has 10 transactions - OK
+2026-12-20 01:02:11.052 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_d, Transaction count: 12
+2026-12-20 01:02:11.052 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_d has 12 transactions (>10)
+2026-12-20 01:02:11.053 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.053 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_2, Transaction count: 10
+2026-12-20 01:02:11.053 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_2 has 10 transactions - OK
+2026-12-20 01:02:11.054 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.054 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_8, Transaction count: 20
+2026-12-20 01:02:11.054 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_8 has 20 transactions (>10)
+2026-12-20 01:02:11.055 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.055 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_7, Transaction count: 11
+2026-12-20 01:02:11.055 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_7 has 11 transactions (>10)
+2026-12-20 01:02:11.055 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.056 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_1, Transaction count: 11
+2026-12-20 01:02:11.056 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_1 has 11 transactions (>10)
+2026-12-20 01:02:11.056 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:11.057 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_3, Transaction count: 5
+2026-12-20 01:02:11.057 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_3 has 5 transactions - OK
+2026-12-20 01:02:14.343 [main] WARN  com.alex.connectors.mysql.StudentJson$Parser - Dropping malformed record: not json
+2026-12-20 01:02:14.346 [main] WARN  com.alex.connectors.mysql.StudentJson$Parser - Dropping student with missing fields: {"id":1,"age":20}
+2026-12-20 01:02:14.399 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.747 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_6, Transaction count: 1000
+2026-12-20 01:02:14.747 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_6 has 1000 transactions (>10)
+2026-12-20 01:02:14.754 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.754 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer-123_ABC, Transaction count: 15
+2026-12-20 01:02:14.754 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer-123_ABC has 15 transactions (>10)
+2026-12-20 01:02:14.755 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.756 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_10, Transaction count: 25
+2026-12-20 01:02:14.756 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_10 has 25 transactions (>10)
+2026-12-20 01:02:14.757 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.757 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, Transaction count: 15
+2026-12-20 01:02:14.757 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer CUSTOMER_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX has 15 transactions (>10)
+2026-12-20 01:02:14.758 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.759 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: , Transaction count: 15
+2026-12-20 01:02:14.759 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer  has 15 transactions (>10)
+2026-12-20 01:02:14.759 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.760 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_5, Transaction count: 1
+2026-12-20 01:02:14.760 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_5 has 1 transactions - OK
+2026-12-20 01:02:14.761 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.761 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_11, Transaction count: -5
+2026-12-20 01:02:14.761 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_11 has -5 transactions - OK
+2026-12-20 01:02:14.761 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.762 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_4, Transaction count: 0
+2026-12-20 01:02:14.762 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_4 has 0 transactions - OK
+2026-12-20 01:02:14.762 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.763 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_9, Transaction count: 9
+2026-12-20 01:02:14.763 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_9 has 9 transactions - OK
+2026-12-20 01:02:14.763 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.764 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_a, Transaction count: 5
+2026-12-20 01:02:14.764 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_a has 5 transactions - OK
+2026-12-20 01:02:14.764 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_b, Transaction count: 15
+2026-12-20 01:02:14.764 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_b has 15 transactions (>10)
+2026-12-20 01:02:14.764 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_c, Transaction count: 10
+2026-12-20 01:02:14.764 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_c has 10 transactions - OK
+2026-12-20 01:02:14.764 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_d, Transaction count: 12
+2026-12-20 01:02:14.764 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_d has 12 transactions (>10)
+2026-12-20 01:02:14.765 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.765 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_2, Transaction count: 10
+2026-12-20 01:02:14.765 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_2 has 10 transactions - OK
+2026-12-20 01:02:14.766 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.766 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_8, Transaction count: 20
+2026-12-20 01:02:14.766 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_8 has 20 transactions (>10)
+2026-12-20 01:02:14.767 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.767 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_7, Transaction count: 11
+2026-12-20 01:02:14.767 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_7 has 11 transactions (>10)
+2026-12-20 01:02:14.768 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.768 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_1, Transaction count: 11
+2026-12-20 01:02:14.768 [main] WARN  com.alex.fraud.functions.ExcessiveTransactionsFilter - *** ALARM *** [ExcessiveTxn] Customer customer_1 has 11 transactions (>10)
+2026-12-20 01:02:14.768 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Initialized with threshold: 10
+2026-12-20 01:02:14.769 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer: customer_3, Transaction count: 5
+2026-12-20 01:02:14.769 [main] INFO  com.alex.fraud.functions.ExcessiveTransactionsFilter - [ExcessiveTxn] Customer customer_3 has 5 transactions - OK
+2026-12-20 01:03:10.623 [main] INFO  org.apache.kafka.clients.producer.ProducerConfig - ProducerConfig values: 
+	acks = all
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = default
+	client.id = 
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.class = class org.apache.kafka.clients.producer.internals.DefaultPartitioner
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-20 01:03:10.640 [main] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:03:10.640 [main] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:03:10.640 [main] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797724990639
+2026-12-20 01:03:10.701 [kafka-producer-network-thread | producer-1] INFO  org.apache.kafka.clients.Metadata - [Producer clientId=producer-1] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:03:16.830 [main] INFO  org.apache.kafka.clients.producer.KafkaProducer - [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+2026-12-20 01:03:38.178 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = false
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-enumerator-consumer
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:03:38.195 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:03:38.195 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:03:38.196 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:03:38.196 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:03:38.196 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725018195
+2026-12-20 01:03:38.197 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.clients.admin.AdminClientConfig - AdminClientConfig values: 
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-enumerator-admin-client
+	connections.max.idle.ms = 300000
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 120000
+	retries = 5
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'key.deserializer' was supplied but isn't a known config.
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'value.deserializer' was supplied but isn't a known config.
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'enable.auto.commit' was supplied but isn't a known config.
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'group.id' was supplied but isn't a known config.
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'auto.offset.reset' was supplied but isn't a known config.
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:03:38.206 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725018206
+2026-12-20 01:03:38.292 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-0
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:03:38.292 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-9
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:03:38.292 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:03:38.298 [Source: redpanda-student -> parse-json (2/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:03:38.298 [Source: redpanda-student -> parse-json (2/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:03:38.298 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725018298
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (1/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (1/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725018299
+2026-12-20 01:03:38.299 [Source: redpanda-student -> parse-json (10/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:03:38.300 [Source: redpanda-student -> parse-json (10/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:03:38.300 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:03:38.300 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:03:38.300 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725018300
+2026-12-20 01:03:38.301 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.KafkaConsumer - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Subscribed to partition(s): student-1
+2026-12-20 01:03:38.301 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.KafkaConsumer - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Subscribed to partition(s): student-2
+2026-12-20 01:03:38.301 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.KafkaConsumer - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Subscribed to partition(s): student-0
+2026-12-20 01:03:38.307 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:03:38.309 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:03:38.309 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:03:38.472 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.internals.AbstractCoordinator - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Discovered group coordinator localhost:9092 (id: 2147483647 rack: null)
+2026-12-20 01:03:38.472 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.internals.AbstractCoordinator - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Discovered group coordinator localhost:9092 (id: 2147483647 rack: null)
+2026-12-20 01:03:38.472 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.internals.AbstractCoordinator - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Discovered group coordinator localhost:9092 (id: 2147483647 rack: null)
+2026-12-20 01:03:38.475 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Found no committed offset for partition student-1
+2026-12-20 01:03:38.475 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Found no committed offset for partition student-0
+2026-12-20 01:03:38.475 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Found no committed offset for partition student-2
+2026-12-20 01:03:38.478 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.internals.SubscriptionState - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Resetting offset for partition student-1 to offset 0.
+2026-12-20 01:03:38.478 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.internals.SubscriptionState - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Resetting offset for partition student-0 to offset 0.
+2026-12-20 01:03:38.478 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.internals.SubscriptionState - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Resetting offset for partition student-2 to offset 0.
+2026-12-20 01:04:32.495 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = false
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-enumerator-consumer
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:04:32.517 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:04:32.517 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:04:32.517 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:04:32.517 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:04:32.518 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725072517
+2026-12-20 01:04:32.518 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.clients.admin.AdminClientConfig - AdminClientConfig values: 
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-enumerator-admin-client
+	connections.max.idle.ms = 300000
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 120000
+	retries = 5
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'key.deserializer' was supplied but isn't a known config.
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'value.deserializer' was supplied but isn't a known config.
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'enable.auto.commit' was supplied but isn't a known config.
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'group.id' was supplied but isn't a known config.
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] WARN  org.apache.kafka.clients.admin.AdminClientConfig - The configuration 'auto.offset.reset' was supplied but isn't a known config.
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:04:32.528 [SourceCoordinator-Source: redpanda-student -> parse-json] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725072528
+2026-12-20 01:04:32.602 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-0
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:04:32.602 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:04:32.602 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = default
+	client.id = flink-lab-mysql-9
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = flink-lab-mysql
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (10/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (10/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725072609
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (1/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (1/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:04:32.609 [Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725072609
+2026-12-20 01:04:32.610 [Source: redpanda-student -> parse-json (2/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'client.id.prefix' was supplied but isn't a known config.
+2026-12-20 01:04:32.610 [Source: redpanda-student -> parse-json (2/10)#0] WARN  org.apache.kafka.clients.consumer.ConsumerConfig - The configuration 'partition.discovery.interval.ms' was supplied but isn't a known config.
+2026-12-20 01:04:32.610 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:04:32.610 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:04:32.610 [Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725072610
+2026-12-20 01:04:32.611 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.KafkaConsumer - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Subscribed to partition(s): student-2
+2026-12-20 01:04:32.611 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.KafkaConsumer - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Subscribed to partition(s): student-0
+2026-12-20 01:04:32.611 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.KafkaConsumer - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Subscribed to partition(s): student-1
+2026-12-20 01:04:32.617 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:04:32.617 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:04:32.617 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:04:32.618 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.internals.AbstractCoordinator - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Discovered group coordinator localhost:9092 (id: 2147483647 rack: null)
+2026-12-20 01:04:32.618 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.internals.AbstractCoordinator - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Discovered group coordinator localhost:9092 (id: 2147483647 rack: null)
+2026-12-20 01:04:32.618 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.internals.AbstractCoordinator - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Discovered group coordinator localhost:9092 (id: 2147483647 rack: null)
+2026-12-20 01:04:32.620 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Found no committed offset for partition student-1
+2026-12-20 01:04:32.620 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Found no committed offset for partition student-2
+2026-12-20 01:04:32.620 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Found no committed offset for partition student-0
+2026-12-20 01:04:32.623 [Source Data Fetcher for Source: redpanda-student -> parse-json (2/10)#0] INFO  org.apache.kafka.clients.consumer.internals.SubscriptionState - [Consumer clientId=flink-lab-mysql-1, groupId=flink-lab-mysql] Resetting offset for partition student-2 to offset 0.
+2026-12-20 01:04:32.623 [Source Data Fetcher for Source: redpanda-student -> parse-json (1/10)#0] INFO  org.apache.kafka.clients.consumer.internals.SubscriptionState - [Consumer clientId=flink-lab-mysql-0, groupId=flink-lab-mysql] Resetting offset for partition student-1 to offset 0.
+2026-12-20 01:04:32.623 [Source Data Fetcher for Source: redpanda-student -> parse-json (10/10)#0] INFO  org.apache.kafka.clients.consumer.internals.SubscriptionState - [Consumer clientId=flink-lab-mysql-9, groupId=flink-lab-mysql] Resetting offset for partition student-0 to offset 0.
+2026-12-20 01:04:32.679 [batch-per-5s -> Sink: mysql-student (1/1)#0] INFO  com.alex.connectors.mysql.SinkToMySQL - Connected to jdbc:mysql://localhost:3307/test?rewriteBatchedStatements=true (subtask 0)
+2026-12-20 01:04:35.088 [batch-per-5s -> Sink: mysql-student (1/1)#0] INFO  com.alex.connectors.mysql.SinkToMySQL - Upserted 30 students into MySQL
+2026-12-20 01:05:01.525 [main] INFO  org.apache.kafka.clients.producer.ProducerConfig - ProducerConfig values: 
+	acks = all
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = default
+	client.id = 
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.class = class org.apache.kafka.clients.producer.internals.DefaultPartitioner
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism = GSSAPI
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.1, TLSv1]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLS
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-20 01:05:01.542 [main] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka version: 2.4.1
+2026-12-20 01:05:01.542 [main] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: c57222ae8cd7866b
+2026-12-20 01:05:01.543 [main] INFO  org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797725101541
+2026-12-20 01:05:01.630 [kafka-producer-network-thread | producer-1] INFO  org.apache.kafka.clients.Metadata - [Producer clientId=producer-1] Cluster ID: redpanda.9b885431-9e3b-4a7b-913b-a432ac652cbb
+2026-12-20 01:05:02.339 [main] INFO  org.apache.kafka.clients.producer.KafkaProducer - [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+2026-12-20 01:05:02.823 [Source: redpanda-student -> parse-json (2/10)#0] WARN  com.alex.connectors.mysql.StudentJson$Parser - Dropping malformed record: not json
+2026-12-20 01:05:05.013 [batch-per-5s -> Sink: mysql-student (1/1)#0] INFO  com.alex.connectors.mysql.SinkToMySQL - Upserted 30 students into MySQL

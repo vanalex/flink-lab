@@ -123,6 +123,30 @@ Optional arguments: `--length <n>` (default 5), and `--port <port>` / `--host <h
 
 ---
 
+## 5. Kafka to MySQL (connector)
+
+`com.alex.connectors.mysql.KafkaToMySQL` reads JSON students from the Redpanda topic `student` and writes them to the MySQL table `test.Student`. Both run in `docker-compose.yml`.
+
+```
+KafkaSource ──> parse JSON ──> windowAll (tumbling, 10 s) ──> SinkToMySQL
+ (student)      (drop bad)      one List<Student> per window   one JDBC batch + commit per list
+```
+
+- `SinkToMySQL` is a hand-written `RichSinkFunction`: `open()` connects and prepares the statement, `invoke()` writes a whole window as one batch in one transaction, `close()` releases everything.
+- It **upserts** on `id` (`ON DUPLICATE KEY UPDATE`). Flink delivers at-least-once here, so after a restart some records arrive again. A plain `INSERT` would fail on the duplicate key; the upsert just rewrites the same row.
+- Malformed JSON is logged and dropped instead of failing the job.
+- `windowAll` isn't keyed, so it always runs as a single task, and so does the sink.
+
+**Run**
+1. `docker compose up -d` (MySQL is on host port **3307**, because a native MySQL may already use 3306).
+2. Start `KafkaToMySQL`. Optional: `--window-seconds 5`, `--brokers`, `--topic`, `--jdbc-url`, `--jdbc-user`, `--jdbc-password`.
+3. Start `com.alex.connectors.mysql.StudentProducer` to send test data (`--count 100 --interval-ms 500`).
+4. Check: `docker exec mysql mysql -uroot -proot123456 -e "SELECT COUNT(*) FROM test.Student"`
+
+Outside IntelliJ, Flink 1.13 on JDK 17+ needs `--add-opens=java.base/java.lang=ALL-UNNAMED` (plus `java.util`, `java.lang.reflect`, `java.io`, `java.nio`, `sun.nio.ch`, `java.net`, `java.text`, `java.time`, `java.util.concurrent`) on the `java` command line.
+
+---
+
 ## Building
 
 ```bash
